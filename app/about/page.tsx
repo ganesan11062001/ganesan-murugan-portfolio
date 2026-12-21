@@ -95,7 +95,6 @@ const journey: JourneyItem[] = [
     kind: 'work',
     logo: '/COE.png',
     accent: '#22d3ee',
-    status: 'current',
   },
   {
     title: 'Lead Graduate Research Assistant',
@@ -107,7 +106,6 @@ const journey: JourneyItem[] = [
     kind: 'work',
     logo: '/northeastern-rc.png',
     accent: '#f472b6',
-    status: 'current',
   },
   {
     title: 'Graduating',
@@ -117,7 +115,7 @@ const journey: JourneyItem[] = [
     kind: 'education',
     logo: '/graduation-cap.png',
     accent: '#facc15',
-    status: 'incoming',
+    status: 'current',
   },
 ];
 
